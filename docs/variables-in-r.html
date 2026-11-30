@@ -76,8 +76,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-8ea72dc5fed832574809a9c94082fbbb.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-077691391195616ccc305b3b5ddfe745.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-efc530f6b57c7f277d5b713d738dc89e.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-ca452bfaa805617fc617fb482a8204aa.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-796868554cad9554753f7c442bf1485c.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -112,6 +112,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="./site-kit/rsa-signup.js" defer=""></script>
 
 
+<link rel="stylesheet" href="includes/course-ads/course-ads.css">
 <meta property="og:title" content="3&nbsp; Variables in R – Introduction to R">
 <meta property="og:description" content="A beginner-friendly introduction to the R programming language.">
 <meta property="og:image" content="https://intro-r.rsquaredacademy.com/img/social-card.png">
@@ -149,6 +150,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li class="nav-item">
     <a class="nav-link" href="https://github.com/rsquaredacademy-publications/intro-r/"> 
 <span class="menu-text">GitHub</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://app.rsquaredacademy.com/?utm_source=ebook-intro-r&amp;utm_medium=nav&amp;utm_campaign=own-sites"> 
+<span class="menu-text">Courses</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -318,9 +323,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#key-points" id="toc-key-points" class="nav-link" data-scroll-target="#key-points">Key points</a></li>
   </ul>
 </nav>
-    </div>
+    <div class="quarto-margin-footer"><div class="margin-footer-item">
+<section class="rsa-course-footer rsa-course-side rsa-codecard" aria-label="Free courses">
+<h2 class="rsa-big anchorjs-ignore">Write the code.<br>See the result.</h2>
+<p class="rsa-promise">Free interactive courses with business data, in your browser.</p>
+<div class="rsa-editor" role="img" aria-label="R code in a lesson editor and the output it prints: UPI 4967, Credit Card 2487, Debit Card 1282">
+<div class="rsa-etab"><span class="rsa-efile">orders.R</span><span class="rsa-run">▶ Run</span></div>
+<pre class="rsa-code" aria-hidden="true"><span class="t-f">library</span>(dplyr)
+<span class="t-f">read.csv</span>(<span class="t-s">"orders.csv"</span>) <span class="t-o">|&gt;</span>
+  <span class="t-f">count</span>(payment_method) <span class="t-o">|&gt;</span>
+  <span class="t-f">slice_max</span>(n, n = <span class="t-n">3</span>)</pre>
+<div class="rsa-out" aria-hidden="true" style="--lab:8em"><span class="rsa-outlabel">Output</span>
+<pre class="rsa-outpre">  payment_method    n
+1            UPI 4967
+2    Credit Card 2487
+3     Debit Card 1282</pre>
+</div>
+</div>
+<a class="rsa-offer" href="https://app.rsquaredacademy.com/?utm_source=ebook-intro-r&amp;utm_medium=footer&amp;utm_campaign=own-sites"><span class="rsa-offer-text">Free courses<br><b>R, SQL, Python</b></span><span class="rsa-offer-cta">Start free →</span></a>
+</section>
+
+</div></div></div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content page-columns page-full" id="quarto-document-content">
+<nav class="rsa-course-nav column-screen" aria-label="Free courses">
+<a class="rsa-course-bar" href="https://app.rsquaredacademy.com/?utm_source=ebook-intro-r&amp;utm_medium=bar&amp;utm_campaign=own-sites">Learn R, SQL and Python by writing code in your browser. <span class="rsa-course-bar-cta">Free courses →</span></a>
+</nav>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -447,6 +475,50 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 
 </main> <!-- /main -->
+<nav class="rsa-course-wrap" aria-label="Free courses">
+<section class="rsa-course-card rsa-hero rsa-codecard" aria-label="Free courses">
+<div class="rsa-hero-in">
+<img class="rsa-otto" src="./img/course-ads-otto-pointing.webp" width="240" height="351" loading="lazy" alt="Otto, the Rsquared Academy mascot, pointing at the course">
+<h2 class="rsa-big anchorjs-ignore">Write the code.<br>See the result.</h2>
+<p class="rsa-promise">Free interactive courses with business data, in your browser.</p>
+<ul class="rsa-hero-list">
+<li><a href="https://app.rsquaredacademy.com/intro-r?utm_source=ebook-intro-r&amp;utm_medium=card&amp;utm_campaign=own-sites">Introduction to R</a></li>
+</ul>
+<div class="rsa-editor" role="img" aria-label="R code in a lesson editor and the output it prints: UPI 4967, Credit Card 2487, Debit Card 1282">
+<div class="rsa-etab"><span class="rsa-efile">orders.R</span><span class="rsa-run">▶ Run</span></div>
+<pre class="rsa-code" aria-hidden="true"><span class="t-f">library</span>(dplyr)
+<span class="t-f">read.csv</span>(<span class="t-s">"orders.csv"</span>) <span class="t-o">|&gt;</span>
+  <span class="t-f">count</span>(payment_method) <span class="t-o">|&gt;</span>
+  <span class="t-f">slice_max</span>(n, n = <span class="t-n">3</span>)</pre>
+<div class="rsa-out" aria-hidden="true" style="--lab:8em"><span class="rsa-outlabel">Output</span>
+<pre class="rsa-outpre">  payment_method    n
+1            UPI 4967
+2    Credit Card 2487
+3     Debit Card 1282</pre>
+</div>
+</div>
+<a class="rsa-offer" href="https://app.rsquaredacademy.com/?utm_source=ebook-intro-r&amp;utm_medium=card&amp;utm_campaign=own-sites"><span class="rsa-offer-text">Free courses<br><b>R, SQL, Python</b></span><span class="rsa-offer-cta">Start free →</span></a>
+</div>
+</section>
+<section class="rsa-course-footer rsa-codecard" aria-label="Free courses">
+<h2 class="rsa-big anchorjs-ignore">Write the code.<br>See the result.</h2>
+<p class="rsa-promise">Free interactive courses with business data, in your browser.</p>
+<div class="rsa-editor" role="img" aria-label="R code in a lesson editor and the output it prints: UPI 4967, Credit Card 2487, Debit Card 1282">
+<div class="rsa-etab"><span class="rsa-efile">orders.R</span><span class="rsa-run">▶ Run</span></div>
+<pre class="rsa-code" aria-hidden="true"><span class="t-f">library</span>(dplyr)
+<span class="t-f">read.csv</span>(<span class="t-s">"orders.csv"</span>) <span class="t-o">|&gt;</span>
+  <span class="t-f">count</span>(payment_method) <span class="t-o">|&gt;</span>
+  <span class="t-f">slice_max</span>(n, n = <span class="t-n">3</span>)</pre>
+<div class="rsa-out" aria-hidden="true" style="--lab:8em"><span class="rsa-outlabel">Output</span>
+<pre class="rsa-outpre">  payment_method    n
+1            UPI 4967
+2    Credit Card 2487
+3     Debit Card 1282</pre>
+</div>
+</div>
+<a class="rsa-offer" href="https://app.rsquaredacademy.com/?utm_source=ebook-intro-r&amp;utm_medium=footer&amp;utm_campaign=own-sites"><span class="rsa-offer-text">Free courses<br><b>R, SQL, Python</b></span><span class="rsa-offer-cta">Start free →</span></a>
+</section>
+</nav>
 <footer class="rsite-footer">
   <p>Free and open — enjoy the full book online. Explore more at
   <a href="https://ebooks.rsquaredacademy.com">ebooks.rsquaredacademy.com</a>
