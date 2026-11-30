@@ -35,6 +35,8 @@ book:
     right:
       - text: "GitHub"
         href: https://github.com/rsquaredacademy-publications/intro-r/
+      - text: "Courses"
+        href: "https://app.rsquaredacademy.com/?utm_source=ebook-intro-r&utm_medium=nav&utm_campaign=own-sites"
   chapters:
     - index.qmd
     - introduction-to-r.qmd
@@ -74,9 +76,14 @@ format:
     search: true
     code-copy: true
     code-overflow: wrap
+    css: includes/course-ads/course-ads.css
     include-in-header:
       - includes/site-kit-head.html
-    include-after-body: footer.html
+    include-before-body: includes/course-ads/before.html
+    margin-footer: includes/course-ads/side.html
+    include-after-body:
+      - includes/course-ads/after.html
+      - footer.html
   pdf:
     documentclass: scrreprt
     papersize: us-letter
