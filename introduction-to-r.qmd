@@ -1,3 +1,9 @@
+---
+pagetitle: "What is R? A short introduction to R and RStudio"
+title-prefix: ""
+description: "Overview of R: what R is used for, RStudio Desktop and Positron, and the script editor, console and output panes."
+---
+
 # Introduction to R {#sec-introduction-to-r}
 
 > **Learning Objectives:** After this chapter you will be able to:

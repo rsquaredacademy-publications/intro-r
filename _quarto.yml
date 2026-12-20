@@ -16,7 +16,7 @@ sitemap: true
 book:
   title: "Introduction to R"
   author: "Aravind Hebbali"
-  date: last-modified
+  date: "2026-11-30" # change by hand when the text changes; last-modified moved it at every rebuild
   description: "A beginner-friendly introduction to the R programming language."
   site-url: https://intro-r.rsquaredacademy.com
   image: img/social-card.png
